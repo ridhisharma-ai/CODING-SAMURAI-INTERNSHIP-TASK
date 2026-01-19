@@ -48,7 +48,7 @@ An unbeatable Tic-Tac-Toe game powered by the Minimax algorithm. The AI evaluate
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/Samurai_Internship.git
+   git clone https://github.com/ridhisharma-ai/-CODING-SAMURAI-INTERNSHIP-TASK-.git
    ```
 
 2. Navigate to any project folder and open the notebook:
